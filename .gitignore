@@ -1,0 +1,11 @@
+*.exe
+*.o
+*.obj
+*.res
+*.ilk
+*.pdb
+app.ico
+app.rc
+Tools/
+Temp/
+settings.json
