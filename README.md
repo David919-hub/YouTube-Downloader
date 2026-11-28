@@ -7,11 +7,12 @@ A fast, native Windows desktop app for downloading YouTube videos, audio, and fu
 ## Screenshots
 
 ### normal Mode
-<img width="1303" height="775" alt="normal mode" src="https://github.com/user-attachments/assets/9d20a178-a66f-4fa6-b9e0-12da0f5f2bc6" />
+<img width="1920" height="1080" alt="Normal mode" src="https://github.com/user-attachments/assets/9572fcef-8a86-4f28-b088-7dab71b17f28" />
+
 
 
 ### Playlist Mode
-<img width="1920" height="1027" alt="playlist mode" src="https://github.com/user-attachments/assets/815083d3-4cc9-49f8-b913-54f330111de8" />
+<img width="1920" height="1080" alt="Playlist mode" src="https://github.com/user-attachments/assets/7c8edae3-b129-48c9-84b2-470ac9265a71" />
 
 
 ---
