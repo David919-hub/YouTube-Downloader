@@ -76,6 +76,52 @@ The app relies on `yt-dlp`, `ffmpeg`/`ffprobe`, and a JS runtime (`deno` or `qjs
 | `qjs.exe` | [QuickJS-NG](https://github.com/quickjs-ng/quickjs) | Download `qjsc-windows-x86.exe` and rename it to **`qjs.exe`** |
 | `ffmpeg.exe` & `ffprobe.exe` | [FFmpeg-Builds-Win32](https://github.com/defisym/FFmpeg-Builds-Win32/releases/tag/latest) | Extract both into `Tools` |
 
+### ⚡ Tip: Faster Startup with Portable yt-dlp
+
+For better speed, use the **portable (extracted) version of yt-dlp** instead of the single-file `yt-dlp.exe`. The single-file build unpacks itself on every launch, which adds a delay of a second or more. The portable build is already unpacked, so it starts much faster.
+
+**How to set it up:**
+
+1. Download the portable yt-dlp for your system from the [yt-dlp releases page](https://github.com/yt-dlp/yt-dlp/releases).
+2. Extract it.
+3. Put the yt-dlp exe **and** its `_internal` folder together in the app's **`Tools`** folder.
+
+**⚠️ Important: file naming matters**
+
+| Version | Download | Name it must have in `Tools` |
+|---|---|---|
+| **64-bit** | `yt-dlp.exe` | `yt-dlp.exe` |
+| **ARM64** | [yt-dlp_arm64.exe](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_arm64.exe) | **Rename it to `yt-dlp.exe`** |
+| **32-bit** | [yt-dlp_x86.exe](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_x86.exe) | `yt-dlp_x86.exe` (**do not rename**) |
+
+- On **64-bit and ARM64**, the app always looks for `yt-dlp.exe`. For ARM64, rename `yt-dlp_arm64.exe` to `yt-dlp.exe` after downloading.
+- On **32-bit**, the app uses `yt-dlp_x86.exe`, so keep that exact name and keep its internals next to it in the `Tools` folder.
+- Don't mix versions. Each build of the app should use the yt-dlp that matches its architecture.
+
+**Example `Tools` folder:**
+
+64-bit / ARM64:
+
+```text
+Tools\
+├── yt-dlp.exe
+├── _internal\
+├── deno.exe
+├── ffmpeg.exe
+└── ffprobe.exe
+```
+
+32-bit:
+
+```text
+Tools\
+├── yt-dlp_x86.exe
+├── _internal\
+├── qjs.exe
+├── ffmpeg.exe
+└── ffprobe.exe
+```
+
 ---
 
 # Video Fetching & Loading Speed Comparison
